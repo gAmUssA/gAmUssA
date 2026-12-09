@@ -1,37 +1,32 @@
-== 👋 Hello!
+= Viktor Gamov
 
-Thank you for stopping by. My name is Viktor (I also go by Vik) Gamov.
+image::images/ewr-united.jpg[Generated EWR terminal scene with a United aircraft and the Manhattan skyline,2400,800,link=https://gamov.io/]
 
-I’m a Principal Developer Advocate at Confluent, founded by the original creators of Apache Kafka®. 
-As a Java Champion and an esteemed speaker, sometimes I'm known for insightful presentations at top industry events like JavaOne, Devoxx, Kafka Summit, and QCon. His expertise spans distributed systems, real-time data streaming, JVM, and DevOps. 
-You can find my past talks at https://speaking.gamov.io/[https://speaking.gamov.io].
+Hi, I'm Viktor. Vik works too.
+I'm a Principal Developer Advocate at https://www.confluent.io/[Confluent] and a https://javachampions.org/[Java Champion].
+I build distributed systems and help developers work with Kafka, Flink, and real-time data.
 
-What do I do? 
-A few things:
+Most of my work is in Java and Kotlin, including agents built with LangChain4j and Quarkus.
+I've also been shipping Swift apps and trying local coding models on real repositories.
+I want to know whether an agent can fix my code and pass the tests when I'm offline or hit a cloud model's usage limit.
 
-* I occasionally http://gamov.io/posts.html[👨🏼‍💻 blog]
-* I make some videos and livestream on https://gamov.dev/youtube[🎥 Youtube].
-* And push some code to https://github.com/gamussa[🐱 Github]
+== Things I'm building
 
-I co-authored Manning’s book https://kafkainaction.org[📘 «Kafka in Action»] and O’Reilly’s book https://www.oreilly.com/library/view/enterprise-web-development/9781449357023/[📗 «Enterprise Web Development. Building HTML5 Applications: From Desktop to Mobile].
+* https://gamov.io/tempus/[Tempus]: world clocks and a meeting finder for iPhone, iPad, and Apple Watch. https://apps.apple.com/us/app/tempus-world-clock/id6757654219[App Store].
+* https://gamov.io/koima/[Koima]: a power-nap timer for Apple Watch. https://apps.apple.com/us/app/koima/id6790511430[App Store].
+* https://gamov.io/calliope/[Calliope]: a VS Code extension that renders Markdown as you write. https://github.com/gamussa/calliope-md[Source] · https://marketplace.visualstudio.com/items?itemName=vikgamov.calliope-md[VS Code Marketplace].
 
-You can follow me on https://x.com/gamussa[🐦 Twitter/X] and https://instagram.com/gamussa[🖼 Instagram], where I post about gym and food adventures and insights into open-source and developer advocacy.
+== Streaming to the Brain
 
+I write at https://gamov.io/[gamov.io] about stream processing and building software with AI.
+In https://gamov.io/posts/beyond-ollama/[Putting local coding models to work], I look at what happens when local agents have to edit code, run tests, and repair their mistakes.
+The https://gamov.io/agent-bench/bench-results/local-engines-suite[benchmark results] and https://github.com/gamussa/dotfiles[my dotfiles] are there if you want to dig into the setup.
 
-++++
-<p align="center">
-  <a href="https://github.com/gamussa?tab=repositories">
-    <img
-      align="center"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=gamussa&layout=compact"
-    />
-  </a>
-  <a href="https://github.com/gamussa?tab=repositories">
-    <img
-      align="center"
-      height="165"
-      src="https://github-readme-stats.vercel.app/api?username=gamussa&count_private=true&show_icons=true&custom_title=Github%20Status&hide=issues"
-    />
-  </a>
-</p>
-++++
+You'll find my conference talks at https://speaking.gamov.io/[speaking.gamov.io], and demos and livestreams on https://www.youtube.com/@viktorgamov[YouTube].
+I also co-host https://www.youtube.com/@devrelradio[DevRel Radio].
+
+I co-authored https://www.manning.com/books/kafka-in-action[Kafka in Action] and https://www.oreilly.com/library/view/enterprise-web-development/9781449357023/[Enterprise Web Development].
+
+https://bsky.app/profile/gamussa.dev[Bluesky] · https://www.linkedin.com/in/vikgamov[LinkedIn] · https://x.com/gamussa[X] · https://www.instagram.com/gamussa/[Instagram]
+
+And as always, have a nice day!
