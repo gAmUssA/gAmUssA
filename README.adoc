@@ -12,9 +12,18 @@ I want to know whether an agent can fix my code and pass the tests when I'm offl
 
 == Things I'm building
 
+* https://sql.selectstar.stream/[Flink SQL Playground]: run streaming and batch SQL queries in the browser.
+* https://ai-assisted.engineering/[AI-Assisted Engineering]: conference talks, demos, and practical examples of developing software with AI.
 * https://gamov.io/tempus/[Tempus]: world clocks and a meeting finder for iPhone, iPad, and Apple Watch. https://apps.apple.com/us/app/tempus-world-clock/id6757654219[App Store].
 * https://gamov.io/koima/[Koima]: a power-nap timer for Apple Watch. https://apps.apple.com/us/app/koima/id6790511430[App Store].
 * https://gamov.io/calliope/[Calliope]: a VS Code extension that renders Markdown as you write. https://github.com/gamussa/calliope-md[Source] · https://marketplace.visualstudio.com/items?itemName=vikgamov.calliope-md[VS Code Marketplace].
+* https://timemytalk.app/[Time My Talk]: an agenda-based timer for talks, workshops, and meetings.
+* https://irontrainer.app/[Iron Trainer]: a triathlon training app with Strava and Apple sign-in.
+
+== Learn with me
+
+https://gamov.io/workshops/codepocalypse-langchain4j/[Building Java agents with LangChain4j] is my Codepocalypse Now workshop companion.
+Work through seven chapters with Java code and exercises, from chat and MCP tools to typed workflows, human approval, and observability.
 
 == Streaming to the Brain
 
